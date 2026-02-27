@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest Loading — Aetherial scroll</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div class="nebula-glow"></div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <h1>✨ Loading your quest... ✨</h1>
+            <div class="quest-spinner"></div>
+            <p class="loading-text">Preparing the world ahead…</p>
+        </div>
+    </div>
+
+    <div class="hud" id="hud">
+        📱 <span id="deviceLabel">Desktop</span> | 📏 <span id="widthDisplay"></span> x <span id="heightDisplay"></span>
+    </div>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="boss-alert" id="bossAlert">⚡ BOSS APPROACHING ⚡</div>
+
+    <div class="container">
+      
+        <section class="hero" id="hero">
+            <h1>⚔️ Start Quest ⚔️</h1>
+            <p>Start your quest by scrolling</p>
+            <div class="scroll-indicator">✨ ↓ ✨</div>
+        </section>
+
+        <div class="instruction" role="note">🌀 New levels appear as you go further 🌀</div>
+
+       
+        <section class="level" id="level1" aria-label="Level 1: Forest of Whispers">
+            <div class="level-content">
+                <span class="level-badge">✦ LEVEL 1 ✦</span>
+                <div class="level-icon">🌲</div>
+                <h2>The Forest of Whispers</h2>
+                <p>Old trees whisper their secrets. Move quietly.</p>
+                <div class="level-divider"></div>
+                <p class="level-nav" role="button" tabindex="0">↓ Continue to Level 2 ↓</p>
+            </div>
+        </section>
+
+       
+        <section class="level" id="level2" aria-label="Level 2: Crystal Mountains">
+            <div class="level-content">
+                <span class="level-badge">✦ LEVEL 2 ✦</span>
+                <div class="level-icon">⛰️</div>
+                <h2>The Crystal Mountains</h2>
+                <p>The peaks sparkle with starlight. Watch your step.</p>
+                <div class="level-divider"></div>
+                <p class="level-nav" role="button" tabindex="0">↓ Continue to Level 3 ↓</p>
+            </div>
+        </section>
+
+        
+        <section class="level" id="level3" aria-label="Level 3: Sunken Desert">
+            <div class="level-content">
+                <span class="level-badge">✦ LEVEL 3 ✦</span>
+                <div class="level-icon">🏜️</div>
+                <h2>The Sunken Desert</h2>
+                <p>Golden sand swallows lost cities. Watch for ghosts.</p>
+                <div class="level-divider"></div>
+                <p class="level-nav" role="button" tabindex="0">↓ Continue to Level 4 ↓</p>
+            </div>
+        </section>
+
+        
+        <section class="level" id="level4" aria-label="Level 4: Shadow Castle">
+            <div class="level-content">
+                <span class="level-badge">✦ LEVEL 4 ✦</span>
+                <div class="level-icon">🏰</div>
+                <h2>The Shadow Castle</h2>
+                <p>The halls are guarded. Face them with courage.</p>
+                <div class="level-divider"></div>
+                <p class="level-nav" role="button" tabindex="0">↓ Continue to Level 5 ↓</p>
+            </div>
+        </section>
+
+      
+        <section class="level" id="level5" aria-label="Level 5: Dragon's Volcano">
+            <div class="level-content">
+                <span class="level-badge">✦ LEVEL 5 ✦</span>
+                <div class="level-icon">🌋</div>
+                <h2>The Dragon's Volcano</h2>
+                <p>The magma throbs. The dragon awakens.</p>
+                <div class="level-divider"></div>
+                <p class="level-nav" role="button" tabindex="0">↓ Face the Boss ↓</p>
+            </div>
+        </section>
+
+  
+        <section class="boss-section" id="bossSection" aria-label="Boss: Elder Dragon">
+            <div class="level-content">
+                <span class="boss-badge">✦ FINAL BOSS ✦</span>
+                <div class="level-icon">🐉</div>
+                <h1>ELDER DRAGON</h1>
+                <p>The ancient dragon wakes from its slumber.</p>
+                <div class="level-divider boss-divider"></div>
+                <p class="boss-message">⚔️ Prepare for battle ⚔️</p>
+            </div>
+        </section>
+
+        <div class="footer">✦ Events and mystical realms — every level is a new adventure ✦</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
